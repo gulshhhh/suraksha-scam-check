@@ -7,6 +7,18 @@ A free, private, on-device web app that helps a scared or rushed person decide w
 🔗 **Live demo:** https://gulshhhh.github.io/suraksha-scam-check/
 📦 **Repo:** https://github.com/gulshhhh/suraksha-scam-check
 👤 **LinkedIn:** https://www.linkedin.com/in/gullu7xyz/ — post the draft in section 6 on this profile
+🏆 **Challenge & rewards:** https://promptwars.in/index.html#rewards
+
+---
+
+## Submission checklist (Hack2Skill)
+
+- [x] Public GitHub repo — https://github.com/gulshhhh/suraksha-scam-check
+- [x] Deployed project — https://gulshhhh.github.io/suraksha-scam-check/
+- [ ] LinkedIn post — copy the draft in section 6 and publish on https://www.linkedin.com/in/gullu7xyz/
+- Submit on Hack2Skill: https://promptwars.in/index.html#rewards
+- Solo entry, English UI. Submissions close at 2:00 PM; only the latest of your two attempts counts.
+- Rewards: top 3 per city event share a cash pool; every completer receives an official certificate; virtual challenges award Prompt Credits for the swag store.
 
 ---
 
