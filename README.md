@@ -6,6 +6,7 @@ A free, private, on-device web app that helps a scared or rushed person decide w
 
 🔗 **Live demo:** https://gulshhhh.github.io/suraksha-scam-check/
 📦 **Repo:** https://github.com/gulshhhh/suraksha-scam-check
+👤 **LinkedIn:** https://www.linkedin.com/in/gullu7xyz/ — post the draft in section 6 on this profile
 
 ---
 
@@ -109,6 +110,7 @@ Paste the resulting `https://<your-username>.github.io/suraksha-scam-check/` URL
 >
 > Live demo: https://gulshhhh.github.io/suraksha-scam-check/
 > Code: https://github.com/gulshhhh/suraksha-scam-check
+> Connect with me: https://www.linkedin.com/in/gullu7xyz/
 
 ---
 
