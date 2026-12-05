@@ -6,7 +6,7 @@ A free, private, on-device web app that helps a scared or rushed person decide w
 
 🔗 **Live demo:** https://gulshhhh.github.io/suraksha-scam-check/
 📦 **Repo:** https://github.com/gulshhhh/suraksha-scam-check
-👤 **LinkedIn post:** https://www.linkedin.com/feed/update/urn:li:activity:7534888886649503744/
+👤 **LinkedIn post:** https://www.linkedin.com/posts/gullu7xyz_i-built-suraksha-for-promptwars-quad-bengaluru-share-7534888884783104000-Rlh8/
 🏆 **Challenge & rewards:** https://promptwars.in/index.html#rewards
 
 ---
@@ -15,7 +15,7 @@ A free, private, on-device web app that helps a scared or rushed person decide w
 
 - [x] Public GitHub repo — https://github.com/gulshhhh/suraksha-scam-check
 - [x] Deployed project — https://gulshhhh.github.io/suraksha-scam-check/
-- [x] LinkedIn post — https://www.linkedin.com/feed/update/urn:li:activity:7534888886649503744/
+- [x] LinkedIn post — https://www.linkedin.com/posts/gullu7xyz_i-built-suraksha-for-promptwars-quad-bengaluru-share-7534888884783104000-Rlh8/
 - Submit on Hack2Skill: https://promptwars.in/index.html#rewards
 - Solo entry, English UI. Submissions close at 2:00 PM; only the latest of your two attempts counts.
 - Rewards: top 3 per city event share a cash pool; every completer receives an official certificate; virtual challenges award Prompt Credits for the swag store.
