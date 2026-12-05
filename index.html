@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1f3a">
+  <meta name="description" content="Suraksha is a free, private tool that checks a suspicious call or message for scam warning signs and tells you what to do — instantly, on your device.">
+  <title>Suraksha — Check it before you act</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1f3a'/%3E%3Cpath d='M32 12l16 6v14c0 11-7 17-16 20-9-3-16-9-16-20V18l16-6z' fill='%2328c4a8'/%3E%3Cpath d='M24 32l6 6 11-12' stroke='%230b1f3a' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Suraksha home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5.2-3.4 8.6-8 10-4.6-1.4-8-4.8-8-10V5l8-3z"/><path class="tick" d="M8 12l3 3 5-6"/></svg>
+        </span>
+        <span class="brand-name">Suraksha</span>
+      </a>
+      <span class="privacy-pill">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5.2-3.4 8.6-8 10-4.6-1.4-8-4.8-8-10V5l8-3z"/></svg>
+        Nothing leaves your device
+      </span>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero wrap">
+      <p class="eyebrow">A free scam checker for everyone</p>
+      <h1>Got a call or message<br>that feels <em>wrong?</em></h1>
+      <p class="hero-sub">Don't act yet. Check it first. In a few seconds, Suraksha tells you if it has scam warning signs — and exactly what to do next.</p>
+      <div class="hero-note">
+        <span class="dot" aria-hidden="true"></span>
+        Made for parents, first-time phone users, students — anyone who just wants a clear answer.
+      </div>
+    </section>
+
+    <!-- ============ CHECKER CARD ============ -->
+    <section class="wrap checker-section" aria-labelledby="checker-title">
+      <div class="checker-card">
+        <h2 id="checker-title" class="sr-only">Check a suspicious message or call</h2>
+
+        <!-- Mode tabs -->
+        <div class="mode-tabs" role="tablist" aria-label="Choose how to check">
+          <button class="mode-tab is-active" role="tab" aria-selected="true" data-mode="message">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H8l-4 4V4z"/></svg>
+            <span>Paste a message</span>
+          </button>
+          <button class="mode-tab" role="tab" aria-selected="false" data-mode="call">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h4l2 5-3 2a13 13 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 014 5a2 2 0 012-2z"/></svg>
+            <span>Describe a call</span>
+          </button>
+          <button class="mode-tab" role="tab" aria-selected="false" data-mode="quiz">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l2 2 4-4M12 3a9 9 0 100 18 9 9 0 000-18z"/></svg>
+            <span>Quick 5 questions</span>
+          </button>
+        </div>
+
+        <!-- Panel: paste message -->
+        <div class="panel is-active" id="panel-message" role="tabpanel">
+          <label for="message-input" class="panel-label">Paste the SMS, WhatsApp message or email here</label>
+          <textarea id="message-input" rows="6" placeholder="Example: Your bank account will be blocked in 10 minutes. Share your OTP to verify KYC. Do not tell anyone."></textarea>
+          <p class="panel-hint">You can also type roughly what the person said — it doesn't need to be exact.</p>
+        </div>
+
+        <!-- Panel: describe call -->
+        <div class="panel" id="panel-call" role="tabpanel" hidden>
+          <label for="call-input" class="panel-label">What did they say on the call?</label>
+          <textarea id="call-input" rows="6" placeholder="Example: A man said he is from CBI, there is a case against me, I must stay on the line and transfer money to avoid arrest."></textarea>
+          <p class="panel-hint">Write it in your own words. Even a few lines is enough.</p>
+        </div>
+
+        <!-- Panel: quick quiz -->
+        <div class="panel" id="panel-quiz" role="tabpanel" hidden>
+          <p class="panel-label">Answer these 5 quick questions. No typing needed.</p>
+          <div class="quiz-list" id="quiz-list"></div>
+        </div>
+
+        <div class="checker-actions">
+          <button id="check-btn" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5.2-3.4 8.6-8 10-4.6-1.4-8-4.8-8-10V5l8-3z"/></svg>
+            Check this now
+          </button>
+          <button id="clear-btn" class="btn btn-ghost">Clear</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESULT ============ -->
+    <section class="wrap result-section" id="result-section" aria-live="polite" hidden>
+      <div class="result-card" id="result-card">
+        <div class="verdict" id="verdict">
+          <span class="verdict-icon" id="verdict-icon" aria-hidden="true"></span>
+          <div class="verdict-copy">
+            <p class="verdict-kicker" id="verdict-kicker"></p>
+            <h2 id="verdict-title"></h2>
+            <p id="verdict-text"></p>
+            <p class="confidence" id="confidence" hidden></p>
+          </div>
+        </div>
+
+        <div class="result-grid">
+          <div class="result-block">
+            <div class="block-head">
+              <h3>Warning signs we found</h3>
+              <span class="count-badge" id="flag-count">0</span>
+            </div>
+            <ul class="flag-list" id="flag-list"></ul>
+          </div>
+
+          <div class="result-block steps-block">
+            <h3>What to do right now</h3>
+            <ol class="steps-list" id="steps-list"></ol>
+          </div>
+        </div>
+
+        <div class="result-actions">
+          <button id="speak-btn" class="btn btn-speak">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zM17 8a5 5 0 010 8M19 5a9 9 0 010 14"/></svg>
+            Read this out loud
+          </button>
+          <a class="btn btn-danger" href="tel:1930">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h4l2 5-3 2a13 13 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 014 5a2 2 0 012-2z"/></svg>
+            Call 1930 (Cybercrime Helpline)
+          </a>
+          <a class="btn btn-outline" href="https://cybercrime.gov.in" target="_blank" rel="noopener">Report online at cybercrime.gov.in</a>
+        </div>
+
+        <button id="again-btn" class="link-btn">← Check another message or call</button>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="wrap learn-section" aria-labelledby="learn-title">
+      <div class="section-head">
+        <h2 id="learn-title">Know the signs</h2>
+        <p>Scams follow a pattern. Once you know it, it's much harder to fool you.</p>
+      </div>
+      <div class="learn-grid">
+        <article class="learn-card">
+          <span class="learn-icon red" aria-hidden="true">!</span>
+          <h3>"Digital arrest"</h3>
+          <p>Someone claims to be police or CBI, says a case is registered, and orders you to stay on a video call until you pay. <strong>Real police never do this over a call.</strong></p>
+        </article>
+        <article class="learn-card">
+          <span class="learn-icon amber" aria-hidden="true">⌛</span>
+          <h3>Urgency &amp; secrecy</h3>
+          <p>"Act in 10 minutes." "Don't tell anyone." Pressure and secrecy are the biggest warning signs. A real organisation will let you pause and call back.</p>
+        </article>
+        <article class="learn-card">
+          <span class="learn-icon teal" aria-hidden="true">⌁</span>
+          <h3>KYC / bank calls</h3>
+          <p>Your bank will <strong>never</strong> ask for your OTP, PIN, CVV or password. If someone does, it is a scam. Hang up and call the number on your card.</p>
+        </article>
+        <article class="learn-card">
+          <span class="learn-icon blue" aria-hidden="true">☎</span>
+          <h3>Cloned voice of a relative</h3>
+          <p>A "family member" urgently needs money. AI can copy a voice now. Hang up and call that person back on their own number before sending anything.</p>
+        </article>
+        <article class="learn-card">
+          <span class="learn-icon violet" aria-hidden="true">↗</span>
+          <h3>Too-good-to-be-true offers</h3>
+          <p>High salary work-from-home jobs, big returns on a small investment, lottery winnings — all designed to make you pay a "fee" first.</p>
+        </article>
+        <article class="learn-card">
+          <span class="learn-icon green" aria-hidden="true">✓</span>
+          <h3>The safe habit</h3>
+          <p>Stop. Breathe. Do not click, pay or share. Call a family member. Then verify independently using a number you find yourself — not one they give you.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ HELPLINE STRIP ============ -->
+    <section class="wrap helpline-section">
+      <div class="helpline-card">
+        <div>
+          <h2>If you already lost money, act fast.</h2>
+          <p>Call the national cybercrime helpline <strong>1930</strong> immediately, or report online within minutes. Speed matters.</p>
+        </div>
+        <div class="helpline-actions">
+          <a class="btn btn-danger" href="tel:1930">Call 1930 now</a>
+          <a class="btn btn-outline" href="https://cybercrime.gov.in" target="_blank" rel="noopener">File a report</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><strong>Suraksha</strong> — spot it, stop it, before it costs anything.</p>
+      <p>Free, private and offline. Built for the PromptWars × Quad Bengaluru challenge.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
