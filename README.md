@@ -4,8 +4,8 @@
 
 A free, private, on-device web app that helps a scared or rushed person decide whether a call/message is a scam — and tells them exactly what to do next.
 
-🔗 **Live demo:** *(add your GitHub Pages URL here)*
-📦 **Repo:** *(add your public GitHub repo URL here)*
+🔗 **Live demo:** https://gulshhhh.github.io/suraksha-scam-check/
+📦 **Repo:** https://github.com/gulshhhh/suraksha-scam-check
 
 ---
 
@@ -107,8 +107,8 @@ Paste the resulting `https://<your-username>.github.io/suraksha-scam-check/` URL
 >
 > Spot it. Stop it. Before it costs anything.
 >
-> Live demo: [link]
-> Code: [link]
+> Live demo: https://gulshhhh.github.io/suraksha-scam-check/
+> Code: https://github.com/gulshhhh/suraksha-scam-check
 
 ---
 
